@@ -19,4 +19,5 @@
     <Project Path="Tyuiu.BedenkoAN.Sprint6.Task3.V9.Test/Tyuiu.BedenkoAN.Sprint6.Task3.V9.Test.csproj" Id="c7d5cf39-d250-4833-8fbe-83ff1ccc6d2f" />
     <Project Path="Tyuiu.BedenkoAN.Sprint6.Task3.V9/Tyuiu.BedenkoAN.Sprint6.Task3.V9.csproj" Id="adac2328-2377-47fb-9c94-2ce14cb62b22" />
   </Folder>
+  <Folder Name="/Task4/" />
 </Solution>
