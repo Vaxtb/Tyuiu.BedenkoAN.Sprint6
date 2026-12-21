@@ -36,6 +36,7 @@ namespace Tyuiu.BedenkoAN.Sprint6.Task4.V19
             {
                 MessageBox.Show("Введены неверные данные", "Ошибка",
         MessageBoxButtons.OK, MessageBoxIcon.Error);
+
             }
 
         }

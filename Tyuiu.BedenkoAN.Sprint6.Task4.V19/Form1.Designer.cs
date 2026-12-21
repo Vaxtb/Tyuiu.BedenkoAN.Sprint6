@@ -142,7 +142,7 @@
             textBoxOut_BAN.Multiline = true;
             textBoxOut_BAN.Name = "textBoxOut_BAN";
             textBoxOut_BAN.ReadOnly = true;
-            textBoxOut_BAN.ScrollBars = ScrollBars.Horizontal;
+            textBoxOut_BAN.ScrollBars = ScrollBars.Vertical;
             textBoxOut_BAN.Size = new Size(182, 280);
             textBoxOut_BAN.TabIndex = 0;
             // 
@@ -158,7 +158,7 @@
             series1.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Spline;
             series1.Name = "Series1";
             chartFunction_BAN.Series.Add(series1);
-            chartFunction_BAN.Size = new Size(616, 331);
+            chartFunction_BAN.Size = new Size(649, 315);
             chartFunction_BAN.TabIndex = 2;
             chartFunction_BAN.Text = "chart1";
             title1.Name = "Title1";
@@ -169,7 +169,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(824, 461);
+            ClientSize = new Size(857, 445);
             Controls.Add(chartFunction_BAN);
             Controls.Add(groupBox2);
             Controls.Add(groupBox1);
